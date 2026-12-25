@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# User data / runtime files (never commit)
+*.user
+*.suo
+.vs/
+
+# OS junk
+Thumbs.db
+Desktop.ini
